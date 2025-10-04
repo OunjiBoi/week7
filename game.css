@@ -1,0 +1,109 @@
+/* #container {
+	margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#layer {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    
+    border: 3px solid black;
+}
+
+.square {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    border: 3px solid black;
+}
+
+.maroon{
+    background-color: maroon; 
+}
+.lightgreen{
+    background-color: lightgreen; 
+}
+
+.magenta{
+    background-color: magenta; 
+} */
+
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #eeff9be6;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+}
+
+fieldset {
+    border: 2px solid #ff0000;
+    border-radius: 8px;
+    padding: 15px 20px;
+    background-color: #00fb8a;
+    width: 520px;
+    
+}
+
+
+input, select, button {
+    font-size: 14px;
+    padding: 5px 8px;
+    margin: 5px;
+    border: 1px solid #88e1ff;
+    border-radius: 4px;
+    outline: none;
+}
+
+button {
+    background-color: #0078D7;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+
+#container {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+#layer {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    border: 2px solid #999;
+    background-color: #ffedf3;
+    border-radius: 6px;
+}
+
+.square {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    border-radius: 3px;
+    border: 1px solid #333785;
+    transition: transform 0.2s;
+}
+
+
+
+/* สีของกล่อง (เลือกจาก dropdown) */
+.maroon {
+    background-color: maroon; 
+}
+.lightgreen {
+    background-color: lightgreen; 
+}
+.magenta {
+    background-color: magenta; 
+}
